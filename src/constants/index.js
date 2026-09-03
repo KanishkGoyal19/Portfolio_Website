@@ -176,7 +176,7 @@ export const wtrReports = [
       {
         heading: "Introduction",
         paragraphs: [
-          "The first project supported the Christkindl Market, which is an event organized by the City's Events Team. I developed two solutions for this project. My first approach focused on Microsoft Office tools because municipal governments handle sensitive information and are subject to strict MFIPPA privacy and security policies that limit the technologies employees can use. As a result, I was encouraged to use Microsoft Office tools and keep the solution within the City's existing environment.",
+          "My Summer 2026 coop work term was spent at the Digital Kitchener Innovation Lab. The Digital Kitchener Innovation Lab is operated by City of Kitchener and works closely with City staff to create digital solutions that improve municipal services and internal operations. Rather than developing commercial software, the lab explores custom solutions that address challenges faced by City staff and residents where commercial solutions aren’t available or are not accessible. My role was of a Civic Innovation Technology Consultant, which comprised of developing and creating software solutions that improve workflows for City of Kitchener employees and services. I worked primarily with Python, Oracle APEX, Microsoft Power Platform, React, and Microsoft Azure while contributing to projects for different City departments. This report summarizes my work, learning objectives, and the skills I developed throughout the term."
         ],
       },
       {
