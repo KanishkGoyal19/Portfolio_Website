@@ -1,4 +1,15 @@
 export const experiences = [
+    {
+    title: "Civic Innovation Technology Consultant",
+    company_name: "City of Kitchener",
+    icon: "/Images/cityhall.jpg", // Replace with the actual path or URL for the icon if needed
+    iconBg: "#FFF",
+    date: "September 2025 - December 2025",
+    points: [
+      "Built and deployed a full-stack web application using Oracle APEX and SQL, implementing database-driven functionality, application logic, and user-facing workflows to deliver an end-to-end business solution..",
+      "Automated manual business workflows using Microsoft Copilot Studio and Power Automate, reducing repetitive processes and improving efficiency through AI-powered workflow solutions.",
+    ],
+  },
   {
     title: "Customer Service Experience Analyst(Co-op)",
     company_name: "Stryker",
@@ -6,8 +17,8 @@ export const experiences = [
     iconBg: "#FFF",
     date: "September 2025 - December 2025",
     points: [
-      "Collaborated with cross-functional teams to implement digital tools and system enhancements, improving data accessibility and reporting accuracy for the Customer Experience team.",
-      "Analyzed customer service metrics and operational data to identify workflow inefficiencies, resulting in process adjustments that reduced response times by 15%.",
+      "Built Power BI dashboards and Power Automate workflows that replaced manual reporting for the Customer Experience team, improving visibility into KPIs and reducing turnaround time for operational updates.",
+      "Supported system enhancements and digital tool rollouts by testing workflows, validating data, and coordinating with business users to ensure new tools aligned with day-to-day operations.",
     ],
   },
   {
@@ -76,19 +87,18 @@ export const projects = [
     source_code_link: "https://github.com/KanishkGoyal19/Fork-Cast",
   },
   {
-    title: "GridWatch",
+    title: "Guess-the-driver",
     description:
-      "GridWatch is a full-stack Formula 1 analytics and prediction platform that lets users track race statistics, view driver and constructor standings, and submit race predictions for points. Built with Next.js, Tailwind CSS, and MongoDB and REST API's",
+      "Guess-the-driver is a daily guessing game, challenging users to guess the driver of the day. Users can submit their guesses, and use the information provided to make informed decisions. The game is built with React, Next.js, PostgreSQL, and Express.js, providing a seamless and interactive user experience.",
     tags: [
       { name: "React", color: "text-blue-500" },
       { name: "Next.js", color: "text-green-500" },
-      { name: "Tailwind CSS", color: "text-pink-500" },
-      { name: "MongoDB", color: "text-emerald-500" },
-      { name: "API Integration", color: "text-orange-500" },
+      { name: "PostgreSQL", color: "text-emerald-500" },
+      { name: "Express.js", color: "text-orange-500" },
       { name: "Full-Stack", color: "text-indigo-500" },
     ],
     image: "/Images/Project3.png",
-    source_code_link: "https://github.com/KanishkGoyal19/Grid-Watch.git", // update if different
+    source_code_link: "https://github.com/KanishkGoyal19/guess-the-driver.git", // update if different
   },
 ];
 
