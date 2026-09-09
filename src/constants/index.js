@@ -4,7 +4,7 @@ export const experiences = [
     company_name: "City of Kitchener",
     icon: "/Images/cityhall.jpg", // Replace with the actual path or URL for the icon if needed
     iconBg: "#FFF",
-    date: "September 2025 - December 2025",
+    date: "May 2026 - August 2026",
     points: [
       "Built and deployed a full-stack web application using Oracle APEX and SQL, implementing database-driven functionality, application logic, and user-facing workflows to deliver an end-to-end business solution..",
       "Automated manual business workflows using Microsoft Copilot Studio and Power Automate, reducing repetitive processes and improving efficiency through AI-powered workflow solutions.",
