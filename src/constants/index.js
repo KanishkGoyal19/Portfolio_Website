@@ -1,6 +1,6 @@
 export const experiences = [
     {
-    title: "Civic Innovation Technology Consultant",
+    title: "Digital Solutions Developer(Co-op)",
     company_name: "City of Kitchener",
     icon: "/Images/cityhall.jpg", // Replace with the actual path or URL for the icon if needed
     iconBg: "#FFF",
@@ -171,9 +171,9 @@ export const wtrReports = [
   },
   {
     title:
-      "City of Kitchener — Civic Innovation Technology Consultant",
+      "City of Kitchener — Digital Solutions Developer Co-op",
     factCards: [
-      { title: "Role", value: "Civic Innovation Technology Consultant" },
+      { title: "Role", value: "Digital Solutions Developer" },
       { title: "Duration", value: "May 2025 - August 2025" },
       { title: "Team", value: "Digital Kitchener Innovation Lab" },
       { title: "Focus", value: "Oracle APEX, Power Platform" },
@@ -186,7 +186,7 @@ export const wtrReports = [
       {
         heading: "Introduction",
         paragraphs: [
-          "My Summer 2026 coop work term was spent at the Digital Kitchener Innovation Lab. The Digital Kitchener Innovation Lab is operated by City of Kitchener and works closely with City staff to create digital solutions that improve municipal services and internal operations. Rather than developing commercial software, the lab explores custom solutions that address challenges faced by City staff and residents where commercial solutions aren’t available or are not accessible. My role was of a Civic Innovation Technology Consultant, which comprised of developing and creating software solutions that improve workflows for City of Kitchener employees and services. I worked primarily with Python, Oracle APEX, Microsoft Power Platform, React, and Microsoft Azure while contributing to projects for different City departments. This report summarizes my work, learning objectives, and the skills I developed throughout the term."
+          "My Summer 2026 coop work term was spent at the Digital Kitchener Innovation Lab. The Digital Kitchener Innovation Lab is operated by City of Kitchener and works closely with City staff to create digital solutions that improve municipal services and internal operations. Rather than developing commercial software, the lab explores custom solutions that address challenges faced by City staff and residents where commercial solutions aren’t available or are not accessible. My role was of a Digital Solutions Developer, which comprised of developing and creating software solutions that improve workflows for City of Kitchener employees and services. I worked primarily with Python, Oracle APEX, Microsoft Power Platform, React, and Microsoft Azure while contributing to projects for different City departments. This report summarizes my work, learning objectives, and the skills I developed throughout the term."
         ],
       },
       {
